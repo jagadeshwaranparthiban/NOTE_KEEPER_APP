@@ -1,0 +1,6 @@
+package com.example.notemakingapp.model
+
+data class LoginRequest(
+    val email: String,
+    val password: String
+)
